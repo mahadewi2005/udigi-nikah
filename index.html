@@ -1,0 +1,1721 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Wedding Of Krisnu & Asri</title>
+    <meta
+      name="description"
+      content="Undangan pernikahan Krisnu Sentanu dan Ni Wayan Asri, Jumat 11 Desember 2026 di Ketewel, Sukawati, Gianyar, Bali."
+    />
+
+    <!-- Preview foto saat link dibagikan ke WhatsApp, Facebook, dan platform lain.
+         Ganti DOMAIN-ANDA dengan domain website yang sudah aktif menggunakan HTTPS. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="The Wedding Of Krisnu & Asri" />
+    <meta
+      property="og:description"
+      content="Dengan penuh kebahagiaan, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari pernikahan Krisnu & Asri."
+    />
+    <meta
+      property="og:url"
+      content="https://invitation0828.web.id/TheWeddingOfKrisnuAndAsri"
+    />
+    <meta
+      property="og:image"
+      content="https://invitation0828.web.id/TheWeddingOfKrisnuAndAsri/img/9.jpeg"
+    />
+    <meta property="og:image:alt" content="Foto Krisnu & Asri" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Wedding Of Krisnu & Asri" />
+    <meta
+      name="twitter:description"
+      content="Undangan pernikahan Krisnu & Asri, Jumat 11 Desember 2026."
+    />
+    <meta
+      name="twitter:image"
+      content="https://invitation0828.web.id/TheWeddingOfKrisnuAndAsri/img/9.jpeg"
+    />
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.bunny.net" />
+    <link
+      href="https://fonts.bunny.net/css?family=abhaya-libre:400|antic-didone:400"
+      rel="stylesheet"
+    />
+
+    <!-- bootstrap icon-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Tailwind (CDN). Untuk produksi, build dengan Tailwind CLI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              abhaya: ['"Abhaya Libre"', "serif"],
+              antic: ['"Antic Didone"', "serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Hanya yang tidak bisa dibuat utility: keyframes, class yang diatur JS, elemen buatan JS -->
+    <style type="text/tailwindcss">
+      @layer components {
+        .dot {
+          @apply inline-block w-[0.19em] h-[0.19em] bg-current rounded-full mx-[0.3em] align-middle relative -top-[0.06em];
+        }
+
+        body.lock-scroll {
+          overflow: hidden;
+        }
+
+        /* Splash */
+        .splash.done {
+          opacity: 0;
+          visibility: hidden;
+        }
+        .splash-logo .fill {
+          fill: #fff;
+        }
+        .splash-logo .pen {
+          fill: none;
+          stroke: #fff;
+          stroke-width: 44;
+          stroke-linecap: round;
+          stroke-dasharray: 1;
+          stroke-dashoffset: 1;
+          animation: tulis 0.6s cubic-bezier(0.5, 0, 0.3, 1) forwards;
+        }
+        .splash-logo .pen1 {
+          animation-delay: 0.1s;
+          animation-duration: 0.6s;
+        }
+        .splash-logo .pen2 {
+          animation-delay: 0.6s;
+          animation-duration: 0.45s;
+        }
+        .splash-logo .pen5 {
+          animation-delay: 2s;
+          animation-duration: 0.5s;
+        }
+        .splash-logo .hair {
+          fill: none;
+          stroke: #fff;
+          stroke-width: 3.2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+          stroke-dasharray: 1;
+          stroke-dashoffset: 1;
+          animation: tulis 0.9s cubic-bezier(0.5, 0, 0.3, 1) forwards;
+        }
+        .splash-logo .h3 {
+          animation-delay: 1s;
+          animation-duration: 0.95s;
+        }
+        .splash-logo .h4 {
+          animation-delay: 1.8s;
+          animation-duration: 0.5s;
+        }
+        .splash-logo .serif {
+          fill: #fff;
+          opacity: 0;
+          animation: serifMuncul 0.35s ease forwards;
+        }
+        .splash-logo .s1 {
+          animation-delay: 1s;
+        }
+        .splash-logo .s2 {
+          animation-delay: 2.2s;
+        }
+
+        /* Cover */
+        .cover_content > * {
+          opacity: 0;
+          transform: translateY(18px);
+          animation: naik 0.9s ease forwards;
+        }
+        .cover_content > :nth-child(1) {
+          animation-delay: 0.2s;
+        }
+        .cover_content > :nth-child(2) {
+          animation-delay: 0.4s;
+        }
+        .cover_content > :nth-child(3) {
+          animation-delay: 0.6s;
+        }
+        .cover_content > :nth-child(4) {
+          animation-delay: 0.8s;
+        }
+        .cover_content > :nth-child(5) {
+          animation-delay: 1s;
+        }
+        .cover_content > :nth-child(6) {
+          animation-delay: 1.2s;
+        }
+        .cover_content > :nth-child(7) {
+          animation-delay: 1.4s;
+        }
+        body.is-splash .cover_content > * {
+          animation-play-state: paused;
+        }
+        .cover_content.opened > .dear,
+        .cover_content.opened > .guest,
+        .cover_content.opened > .btn {
+          animation: coverHilang 0.7s ease forwards;
+          pointer-events: none;
+        }
+
+        /* Reveal saat scroll */
+        .reveal {
+          opacity: 0;
+          transform: translateY(30px);
+          transition:
+            opacity 1s ease,
+            transform 1s ease;
+        }
+        .reveal.show {
+          opacity: 1;
+          transform: none;
+        }
+        @media (max-width: 799px) {
+          .reveal.from-left,
+          .reveal.from-right {
+            transform: translateY(40px);
+          }
+        }
+
+        /* Mempelai */
+        .person.reveal,
+        .person-cwk.reveal {
+          opacity: 1;
+          transform: none;
+        }
+        .person.reveal > .photo,
+        .person-cwk.reveal > .photo-cwk {
+          opacity: 0;
+          transform: translateX(90px);
+          transition:
+            opacity 1s ease,
+            transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .person.reveal.show > .photo,
+        .person-cwk.reveal.show > .photo-cwk {
+          opacity: 1;
+          transform: none;
+        }
+        .person-cwk.reveal > .photo-cwk {
+          transition-delay: 0.25s;
+        }
+        .person.reveal > h2,
+        .person.reveal > h3,
+        .person-cwk.reveal > h2,
+        .person-cwk.reveal > h3 {
+          opacity: 0;
+          transform: translateY(24px);
+          transition:
+            opacity 0.8s ease,
+            transform 0.8s ease;
+        }
+        .person.reveal.show > h2,
+        .person.reveal.show > h3,
+        .person-cwk.reveal.show > h2,
+        .person-cwk.reveal.show > h3 {
+          opacity: 1;
+          transform: none;
+        }
+        .person.reveal.show > h2 {
+          transition-delay: 0.6s;
+        }
+        .person.reveal.show > h3 {
+          transition-delay: 0.8s;
+        }
+        .person-cwk.reveal.show > h2 {
+          transition-delay: 0.85s;
+        }
+        .person-cwk.reveal.show > h3 {
+          transition-delay: 1.05s;
+        }
+        .person.reveal.show > .photo img,
+        .person-cwk.reveal.show > .photo-cwk img {
+          animation: float 4s ease-in-out 1.6s infinite;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .person *,
+          .person-cwk * {
+            animation: none !important;
+            opacity: 1 !important;
+            transform: none !important;
+          }
+        }
+
+        /* Gift */
+        .gift-list.hide {
+          max-height: 0;
+          opacity: 0;
+        }
+        .btn-copy.done,
+        .btn-copy.done:hover {
+          background: #fff;
+          color: #000;
+        }
+
+        /* Galeri (baris dibuat oleh JS) */
+        .gallery-grid .g-row {
+          display: flex;
+          flex-wrap: nowrap;
+          justify-content: space-between;
+          gap: 8px;
+          margin: 0 0 8px;
+        }
+        .gallery-grid .g-row:last-child {
+          margin-bottom: 0;
+        }
+        .gallery-grid .g-item {
+          flex: none;
+          margin: 0;
+          overflow: hidden;
+          border-radius: 10px;
+          background: #111;
+        }
+        .gallery-grid .g-item img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+        @media (min-width: 641px) {
+          .gallery-grid .g-row {
+            gap: 12px;
+            margin-bottom: 12px;
+          }
+          .gallery-grid .g-row:last-child {
+            margin-bottom: 0;
+          }
+          .gallery-grid .g-item {
+            border-radius: 14px;
+          }
+        }
+
+        .lightbox.open {
+          opacity: 1;
+          visibility: visible;
+        }
+
+        /* Wishes (dibuat oleh JS) */
+        .wish-item {
+          padding: 14px 18px;
+          background: #000;
+          border-left: 2px solid rgba(255, 255, 255, 0.5);
+          border-radius: 8px;
+          animation: wishIn 0.5s ease both;
+        }
+        .wish-item h4 {
+          font-size: 1.05rem;
+          font-weight: 700;
+          margin-bottom: 4px;
+        }
+        .wish-item p {
+          font-size: 1.1rem;
+          line-height: 1.6;
+          word-break: break-word;
+          white-space: pre-line;
+        }
+        .wish-item small {
+          display: block;
+          margin-top: 6px;
+          font-size: 0.8rem;
+          opacity: 0.55;
+        }
+        .wish-empty {
+          text-align: center;
+          opacity: 0.6;
+        }
+
+        /* Tombol musik */
+        .music-btn.show {
+          display: flex;
+        }
+        .music-btn.playing i {
+          animation: musicSpin 3s linear infinite;
+        }
+        .music-btn:not(.playing)::after {
+          content: "";
+          position: absolute;
+          width: 2px;
+          height: 60%;
+          background: #fff;
+          transform: rotate(45deg);
+        }
+      }
+
+      @keyframes tulis {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      @keyframes serifMuncul {
+        to {
+          opacity: 1;
+        }
+      }
+      @keyframes naik {
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @keyframes coverHilang {
+        from {
+          opacity: 1;
+          transform: none;
+          visibility: visible;
+        }
+        to {
+          opacity: 0;
+          transform: translateY(-14px);
+          visibility: hidden;
+        }
+      }
+      @keyframes ornIn {
+        from {
+          opacity: 0;
+          transform: translateY(-8px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @keyframes bloom {
+        from {
+          transform: scale(0.4);
+          opacity: 0;
+        }
+        to {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+      @keyframes geserFoto {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      @keyframes wishIn {
+        from {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @keyframes musicSpin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .splash-logo .pen,
+        .splash-logo .hair {
+          animation: none;
+          stroke-dashoffset: 0;
+        }
+        .splash-logo .serif {
+          animation: none;
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="is-splash font-abhaya leading-[normal] bg-black text-white overflow-x-hidden"
+  >
+    <div
+      class="splash fixed inset-0 z-[2000] flex items-center justify-center bg-black [transition:opacity_1.1s_ease,visibility_1.1s]"
+      id="splash"
+    >
+      <svg
+        class="splash-logo w-[min(62vw,270px)] h-auto overflow-visible [shape-rendering:geometricPrecision]"
+        viewBox="70 60 360 280"
+        aria-label="Logo AK"
+      >
+        <defs>
+          <mask
+            id="mLeg"
+            maskUnits="userSpaceOnUse"
+            x="0"
+            y="0"
+            width="505"
+            height="432"
+          >
+            <path class="pen pen1" pathLength="1" d="M112 326 L250 78" />
+          </mask>
+          <mask
+            id="mStem"
+            maskUnits="userSpaceOnUse"
+            x="0"
+            y="0"
+            width="505"
+            height="432"
+          >
+            <path class="pen pen2" pathLength="1" d="M267 74 L267 314" />
+          </mask>
+          <mask
+            id="mKleg"
+            maskUnits="userSpaceOnUse"
+            x="0"
+            y="0"
+            width="505"
+            height="432"
+          >
+            <path
+              class="pen pen5"
+              pathLength="1"
+              d="M262 214 C300 258 340 296 418 304"
+            />
+          </mask>
+        </defs>
+
+        <path
+          class="fill"
+          mask="url(#mLeg)"
+          d="M243 79 L255 84 L163 316 L190 320 L192 327 L100 328 L103 322 L133 318 Z"
+        />
+        <path class="fill" mask="url(#mStem)" d="M258 76 H276 V312 H258 Z" />
+        <path class="serif s1" d="M222 71 H296 V78 H222 Z" />
+        <path class="serif s1" d="M238 310 H300 V317 H238 Z" />
+        <path
+          class="hair h3"
+          pathLength="1"
+          d="M262 226 C225 198 160 178 112 208 C70 234 84 284 138 284 C190 284 232 250 266 222"
+        />
+        <path
+          class="hair h4"
+          pathLength="1"
+          d="M262 226 C300 200 340 162 374 128"
+        />
+        <path class="serif s2" d="M330 124 L392 120 L394 126 L332 129 Z" />
+        <path
+          class="fill"
+          mask="url(#mKleg)"
+          d="M268 216 C298 250 335 290 375 296 C390 298 405 300 418 304
+       C396 313 365 313 345 301 C318 285 292 259 260 232 Z"
+        />
+      </svg>
+    </div>
+
+    <video
+      class="video-bg fixed inset-0 w-full h-full object-cover z-[-3] grayscale"
+      autoplay
+      muted
+      loop
+      playsinline
+      webkit-playsinline
+      preload="metadata"
+      poster="./img/9.jpeg"
+    >
+      <source src="./img/video-krisnuAsri-kecil.mp4" type="video/mp4" />
+    </video>
+    <div
+      class="overlay fixed inset-0 z-[-2] bg-[linear-gradient(to_right,rgba(0,0,0,0.35)_0%,rgba(0,0,0,0.35)_58%,rgba(0,0,0,0.8)_70%,rgba(0,0,0,0.95)_100%),linear-gradient(to_top,rgba(0,0,0,0.55),transparent_55%)] max-[800px]:bg-[linear-gradient(to_top,rgba(0,0,0,0.95)_0%,rgba(65,65,65,0.75)_45%,rgba(0,0,0,0.25)_100%)]"
+    ></div>
+
+    <main
+      class="cover min-h-screen grid grid-cols-[60%_40%] max-[800px]:grid-cols-1"
+    >
+      <div class="cover_spacer max-[800px]:hidden"></div>
+
+      <section
+        class="cover_content flex flex-col justify-end items-center text-center px-10 pb-[20vh] max-[800px]:px-6 max-[800px]:pb-[25vh]"
+      >
+        <p
+          class="subtitle text-[0.95rem] tracking-[0.6em] pl-[0.6em] uppercase text-white mb-4 max-[800px]:tracking-[0.4em] max-[800px]:text-[0.85rem]"
+        >
+          The Wedding Of
+        </p>
+        <h1
+          class="names font-abhaya font-normal text-[clamp(2.4rem,4.2vw,4rem)] leading-[1.1] uppercase tracking-[0.03em]"
+        >
+          Krisnu <span class="text-white px-[0.1em]">&amp;</span> Asri
+        </h1>
+        <p class="date mt-[22px] text-[1.15rem] tracking-[0.2em] uppercase">
+          Jumat, 11 Desember 2026
+        </p>
+        <div class="divider w-[70px] h-px bg-black mt-8 mb-6 mx-auto"></div>
+        <p class="dear text-[1.05rem] tracking-[0.25em] uppercase">Dear,</p>
+        <p class="guest italic text-[1.7rem] mt-1.5" id="guest"></p>
+        <a
+          href="#undangan"
+          class="btn mt-8 inline-flex items-center gap-2.5 px-8 py-[13px] bg-white text-black border border-[#3f3e3e] font-antic text-[1rem] tracking-[0.22em] uppercase no-underline [transition:background_.3s,color_.3s,border-color_.3s]"
+        >
+          <i class="bi bi-envelope-open"></i> Open Invitation
+        </a>
+      </section>
+    </main>
+
+    <!-- ===== SECTION UNDANGAN ===== -->
+    <section
+      id="undangan"
+      class="undangan relative pt-[90px] px-6 pb-[30px] text-center bg-[radial-gradient(ellipse_80%_260px_at_50%_160px,rgba(255,255,255,0.12),transparent_70%),radial-gradient(ellipse_70%_30%_at_50%_100%,rgba(255,255,255,0.08),transparent_70%),linear-gradient(180deg,rgba(0,0,0,0.96)_0%,rgba(65,65,65,0.8)_50%,rgba(0,0,0,0.98)_100%)] before:content-[''] before:absolute before:inset-x-0 before:-top-[180px] before:h-[180px] before:bg-[linear-gradient(to_bottom,rgba(0,0,0,0)_0%,rgba(0,0,0,0.35)_40%,rgba(65,65,65,0.75)_75%,rgba(0,0,0,0.96)_100%)] before:pointer-events-none"
+    >
+      <div class="wrap reveal max-w-[640px] mx-auto mb-[70px]">
+        <svg
+          class="orn block w-[min(260px,65%)] mx-auto mb-2 text-white [filter:drop-shadow(0_1px_2px_rgba(184,137,46,0.35))] animate-[ornIn_1.4s_ease-out_both] motion-reduce:animate-none"
+          viewBox="0 0 240 48"
+          aria-hidden="true"
+        >
+          <use href="#sulur" />
+          <use href="#sulur" transform="translate(240 0) scale(-1 1)" />
+
+          <g
+            class="padma origin-[120px_38px] animate-[bloom_1.6s_cubic-bezier(0.2,0.8,0.2,1)_0.2s_both] motion-reduce:animate-none"
+            stroke="currentColor"
+            stroke-width="1.2"
+            fill="currentColor"
+            fill-opacity=".12"
+          >
+            <path d="M120 5 C111 14 111 27 120 36 C129 27 129 14 120 5Z" />
+            <path
+              d="M120 5 C111 14 111 27 120 36 C129 27 129 14 120 5Z"
+              transform="rotate(-38 120 38)"
+            />
+            <path
+              d="M120 5 C111 14 111 27 120 36 C129 27 129 14 120 5Z"
+              transform="rotate(38 120 38)"
+            />
+            <path
+              d="M120 8 C111 16 111 28 120 37 C129 28 129 16 120 8Z"
+              transform="rotate(-70 120 38)"
+              opacity=".7"
+            />
+            <path
+              d="M120 8 C111 16 111 28 120 37 C129 28 129 16 120 8Z"
+              transform="rotate(70 120 38)"
+              opacity=".7"
+            />
+            <path d="M108 40 Q120 46 132 40" fill="none" />
+            <circle cx="120" cy="22" r="2" stroke="none" fill-opacity="1" />
+          </g>
+        </svg>
+
+        <p
+          class="aksara text-[clamp(1.8rem,6vw,2.6rem)] leading-[1.4] text-white tracking-[0.08em] mb-8 [text-shadow:0_1px_0_#fff,0_0_14px_rgba(184,137,46,0.25)]"
+        >
+          ᬑᬁᬅᬯᬶᬖ᭄ᬦᬫᬵᬲ᭄ᬢᬸ
+        </p>
+        <p
+          class="salam font-abhaya text-[clamp(1.5rem,5vw,2.6rem)] uppercase tracking-[0.08em] mb-[22px]"
+        >
+          Om Swastyastu
+        </p>
+
+        <p class="intro font-antic text-[1.15rem] leading-[1.8] opacity-90">
+          Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa/Tuhan Yang
+          Maha Esa kami bermaksud mengundang Bapak/Ibu/Saudara/i pada Upacara
+          Manusa Yadnya Pawiwahan (Pernikahan) Putra dan Putri kami.
+        </p>
+      </div>
+
+      <div
+        class="wrap couple max-w-[640px] mx-auto mb-[70px] flex flex-col items-center gap-[18px] min-[800px]:flex-row min-[800px]:justify-center min-[800px]:gap-10"
+      >
+        <div class="person reveal text-center min-[800px]:flex-1">
+          <div
+            class="photo relative w-[min(60%,340px)] aspect-[2/3] mx-auto mb-10 rounded-[1px]"
+          >
+            <img
+              class="relative z-[1] w-full h-full object-cover rounded-[14px] shadow-[0_12px_40px_rgba(0,0,0,0.5)]"
+              src="./img/krisnu.jpeg"
+              alt="Krisnu Sentanu, S.M"
+            />
+          </div>
+          <h2
+            class="font-abhaya font-bold text-[clamp(0.5rem,6vw,3rem)] capitalize tracking-[0.04em] mb-2.5"
+          >
+            Krisnu Sentanu, S.M
+          </h2>
+          <h3 class="font-bold text-[1.05rem] leading-[1.7]">
+            Putra dari<br />Bapak I Nyoman Tirtayasa <br />&amp;<br />Ibu Ni
+            Gusti Putu Siniwi (Alm)
+          </h3>
+        </div>
+
+        <span
+          class="amp reveal zoom font-abhaya text-[2.4rem] min-[800px]:text-[5rem]"
+          >&amp;</span
+        >
+
+        <div class="person-cwk reveal text-center min-[800px]:flex-1">
+          <div
+            class="photo-cwk relative w-[min(60%,340px)] aspect-[2/3] mx-auto mb-10 rounded-[14px]"
+          >
+            <img
+              class="relative z-[1] w-full h-full object-cover rounded-[14px] shadow-[0_12px_40px_rgba(0,0,0,0.5)]"
+              src="./img/asri2.jpeg"
+              alt="Ni Wayan Asri, A. Md.Farm"
+            />
+          </div>
+          <h2
+            class="font-abhaya font-bold text-[clamp(0.5rem,6vw,3rem)] capitalize tracking-[0.04em] mb-2.5"
+          >
+            Ni Wayan Asri, A. Md.Farm
+          </h2>
+          <h3 class="font-bold text-[1.05rem] leading-[1.7]">
+            Putri dari<br />Bapak I Made Demer <br />&amp;<br />Ibu Ni Made Utik
+          </h3>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="doa-section relative min-h-screen flex flex-col justify-center items-center gap-[35px] px-5 py-[30px]"
+    >
+      <div
+        class="doa reveal from-left relative w-full max-w-[600px] px-[35px] py-[45px] text-center bg-white/65 backdrop-blur-[1px] border border-white/80 rounded-[5px] shadow-[0_8px_32px_rgba(0,0,0,0.12)] text-[#222] max-[576px]:px-[22px] max-[576px]:py-[35px]"
+      >
+        <div class="doa-reference flex items-center gap-3 my-[25px] text-left">
+          <span
+            class="[font-family:Georgia,serif] text-[22px] italic text-[#292929] whitespace-nowrap"
+          >
+            Rgveda: X.85.42</span
+          >
+          <div
+            class="reference-line flex-1 h-px bg-[rgba(80,80,80,0.55)]"
+          ></div>
+        </div>
+
+        <h3
+          class="font-antic text-[20px] font-normal leading-[1.8] text-black my-[25px] max-[576px]:text-[17px]"
+        >
+          Ihaiva stam mā vi yaustam, Visvām āyur vyasnutam. Krindantau putrair
+          naptrbhih, Modamānau sve gṛhe.
+        </h3>
+        <p
+          class="doa-arti text-[0.7rem] tracking-[3px] font-bold text-black mb-3"
+        >
+          ARTINYA
+        </p>
+
+        <p
+          class="doa-description font-abhaya text-[14px] leading-[1.9] text-black font-normal max-[576px]:text-[0.9rem]"
+        >
+          Wahai pasangan suami-isteri, semoga kalian tetap bersatu dan tidak
+          pernah terpisahkan. Semoga kalian mencapai hidup penuh kebahagiaan,
+          tinggal di rumah yang penuh kegembiraan bersama seluruh keturunanmu.
+        </p>
+
+        <!-- FOTO SLIDER -->
+        <div class="foto-slider w-full overflow-hidden mt-5 py-2.5">
+          <div
+            class="foto-track flex w-max gap-px animate-[geserFoto_25s_linear_infinite] hover:[animation-play-state:paused] [&>img]:w-[220px] [&>img]:h-[280px] [&>img]:object-cover [&>img]:rounded-[1px] [&>img]:shrink-0 max-[768px]:[&>img]:w-[170px] max-[768px]:[&>img]:h-[230px]"
+          >
+            <img src="./img/1.jpeg" alt="Foto 1" />
+            <img src="./img/5.jpeg" alt="Foto 2" />
+            <img src="./img/23.jpeg" alt="Foto 3" />
+            <img src="./img/12.jpeg" alt="Foto 4" />
+
+            <!-- Duplikat untuk perulangan otomatis -->
+            <img src="./img/1.jpeg" alt="Foto 1" />
+            <img src="./img/5.jpeg" alt="Foto 2" />
+            <img src="./img/23.jpeg" alt="Foto 3" />
+            <img src="./img/12.jpeg" alt="Foto 4" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION ACARA ===== -->
+    <section
+      class="event relative pt-2.5 px-5 pb-[100px] text-center overflow-hidden max-[640px]:pt-[50px] max-[640px]:px-3.5 max-[640px]:pb-[70px]"
+    >
+      <div class="event-bg absolute inset-0 z-[-1] grayscale"></div>
+
+      <h2
+        class="event-title reveal font-antic font-normal text-[clamp(2.7rem,7vw,3.2rem)] mb-10"
+      >
+        Wedding <span class="dot"></span> Event
+      </h2>
+      <div
+        class="countdown reveal flex justify-center gap-2 flex-wrap mb-10 [&>div]:w-[118px] [&>div]:h-[118px] [&>div]:rounded-full [&>div]:flex [&>div]:flex-col [&>div]:items-center [&>div]:justify-center max-[640px]:[&>div]:w-[78px] max-[640px]:[&>div]:h-[78px] [&_strong]:font-antic [&_strong]:font-normal [&_strong]:text-[1rem] [&_strong]:leading-none [&_strong]:[text-shadow:0_2px_6px_rgba(0,0,0,0.6)] max-[640px]:[&_strong]:text-[1.8rem] max-[640px]:[&_strong]:font-medium [&_span]:text-[1rem] [&_span]:mt-1 max-[640px]:[&_span]:text-[0.75rem]"
+      >
+        <div class="cd-item">
+          <strong id="cd-d">00</strong><span>Days</span>
+        </div>
+        <div class="cd-item">
+          <strong id="cd-h">00</strong><span>Hours</span>
+        </div>
+        <div class="cd-item">
+          <strong id="cd-m">00</strong><span>Minutes</span>
+        </div>
+        <div class="cd-item">
+          <strong id="cd-s">00</strong><span>Seconds</span>
+        </div>
+      </div>
+
+      <article
+        class="event-card reveal max-w-[690px] mx-auto p-[30px] flex gap-[30px] items-center text-left bg-black/50 backdrop-blur-[10px] rounded-[18px] max-[640px]:gap-3.5 max-[640px]:p-3.5 max-[640px]:rounded-[14px] max-[380px]:gap-2.5 max-[380px]:p-3"
+      >
+        <img
+          class="w-[237px] h-[300px] object-cover rounded-2xl shrink-0 max-[640px]:w-[38%] max-[640px]:h-auto max-[640px]:aspect-[4/5] max-[640px]:rounded-[10px]"
+          src="./img/21.jpeg"
+          alt="Krisnu & Asri"
+        />
+        <div
+          class="event-info max-[640px]:flex-1 max-[640px]:min-w-0 [&_p]:text-[1.3rem] [&_p]:leading-[1.4] [&_p]:mb-3.5 max-[640px]:[&_p]:text-[0.8rem] max-[640px]:[&_p]:leading-[1.35] max-[640px]:[&_p]:mb-[7px] max-[380px]:[&_p]:text-[0.72rem]"
+        >
+          <h3
+            class="font-antic font-normal text-[2.6rem] mb-[18px] max-[640px]:text-[1.5rem] max-[640px]:mb-2 max-[380px]:text-[1.3rem]"
+          >
+            Resepsi
+          </h3>
+          <p>Jumat, 11 Desember 2026</p>
+          <p>14.00 WITA - Seesai</p>
+          <p>Br. Pamesan, Ketewel, Sukawati, Gianyar, Bali</p>
+          <a
+            class="btn-loc inline-flex items-center gap-3 px-8 py-3 bg-white text-black rounded-[10px] font-antic text-[1.15rem] tracking-[0.08em] no-underline [transition:background_.3s,transform_.3s] hover:bg-[#e6e6e6] hover:-translate-y-0.5 max-[640px]:px-4 max-[640px]:py-[7px] max-[640px]:text-[0.8rem] max-[640px]:gap-[7px] max-[640px]:rounded-lg max-[380px]:px-3 max-[380px]:py-1.5 max-[380px]:text-[0.72rem]"
+            href="https://maps.app.goo.gl/P4mbp2QJY2Nzr4AJ9?g_st=iw"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="bi bi-geo-alt-fill"></i> Location
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== SECTION GALLERY ===== -->
+    <section
+      class="gallery relative pt-[60px] px-5 pb-[90px] overflow-hidden max-[640px]:pt-[50px] max-[640px]:px-3.5 max-[640px]:pb-[70px]"
+    >
+      <div
+        class="gallery-bg absolute inset-0 z-[-1] grayscale bg-[linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85))]"
+      ></div>
+
+      <h2
+        class="gallery-title reveal flex items-center gap-4 max-w-[900px] mx-auto mb-[30px] font-antic font-normal text-[clamp(2rem,7vw,3.2rem)] uppercase"
+      >
+        <span class="gallery-line flex-1 h-px bg-white"></span>
+        <span>Gallery</span>
+      </h2>
+
+      <div
+        class="video-wrap reveal relative w-[min(100%,360px,calc(80vh*9/16))] aspect-[9/16] mx-auto mb-10 rounded-[20px] overflow-hidden bg-black border border-white/35 shadow-[0_0_0_8px_rgba(255,255,255,0.06),0_20px_50px_rgba(0,0,0,0.6)] max-[640px]:w-[min(86%,340px,calc(80vh*9/16))] max-[640px]:rounded-xl max-[640px]:mb-[30px] max-[640px]:shadow-[0_0_0_6px_rgba(255,255,255,0.06),0_14px_36px_rgba(0,0,0,0.55)]"
+      >
+        <video
+          class="absolute inset-0 w-full h-full block object-cover bg-black"
+          id="galleryVideo"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="./img/9.jpeg"
+        >
+          <source src="./img/video-krisnuAsri-kecil.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="gallery-grid block max-w-[900px] mx-auto" id="galleryGrid">
+        <figure class="g-item reveal">
+          <img src="./img/10.jpeg" alt="Galeri 2" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/11.jpeg" alt="Galeri 3" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/5.jpeg" alt="Galeri 2" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/6.jpeg" alt="Galeri 2" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/8.jpeg" alt="Galeri 2" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/9.jpeg" alt="Galeri 2" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/4.jpeg" alt="Galeri 4" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/7.jpeg" alt="Galeri 4" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/14.jpeg" alt="Galeri 5" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/15.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/3.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/16.jpeg" alt="Galeri 7" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/17.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/19.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/2.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/20.jpeg" alt="Galeri 7" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/21.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/22.jpeg" alt="Galeri 7" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/18.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/1.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/5.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/24.jpeg" alt="Galeri 6" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/25.jpeg" alt="Galeri 7" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/23.jpeg" alt="Galeri 7" />
+        </figure>
+        <figure class="g-item reveal">
+          <img src="./img/13.jpeg" alt="Galeri 2" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Lightbox: foto diperbesar saat diklik -->
+    <div
+      class="lightbox fixed inset-0 z-[999] flex items-center justify-center p-5 bg-black/[0.92] opacity-0 invisible select-none [touch-action:pan-y] [transition:opacity_.3s_ease,visibility_.3s]"
+      id="lightbox"
+      aria-hidden="true"
+    >
+      <button
+        class="lb-close absolute top-3.5 right-5 bg-transparent border-0 text-white text-[2.6rem] leading-none cursor-pointer"
+        id="lbClose"
+        type="button"
+        aria-label="Tutup"
+      >
+        &times;
+      </button>
+      <div
+        class="lb-counter absolute top-[22px] left-1/2 -translate-x-1/2 text-[1rem] tracking-[0.15em] opacity-80"
+        id="lbCount"
+      ></div>
+
+      <button
+        class="lb-story absolute bottom-6 left-1/2 -translate-x-1/2 inline-flex items-center gap-2.5 px-[26px] py-[11px] bg-white text-black border-0 rounded-full font-antic text-[1rem] tracking-[0.06em] whitespace-nowrap cursor-pointer z-[2] [transition:opacity_.25s,transform_.2s] active:scale-95 disabled:opacity-60 disabled:cursor-wait"
+        id="lbStory"
+        type="button"
+      >
+        <i class="bi bi-share"></i> <span>Share</span>
+      </button>
+
+      <button
+        class="lb-nav lb-prev absolute top-1/2 -translate-y-1/2 left-4 w-[30px] h-[30px] flex items-center justify-center bg-white/[0.12] text-white border-0 rounded-full text-[0.5rem] cursor-pointer z-[2] [transition:background_.25s] hover:bg-white/[0.28] max-[640px]:left-2 max-[640px]:w-[38px] max-[640px]:h-[38px] max-[640px]:text-[1.1rem]"
+        id="lbPrev"
+        type="button"
+        aria-label="Foto sebelumnya"
+      >
+        <i class="bi bi-chevron-left"></i>
+      </button>
+      <img
+        class="max-w-full max-h-[78vh] rounded-[10px] object-contain [-webkit-user-drag:none] [will-change:transform,opacity] max-[640px]:max-h-[72vh]"
+        src=""
+        alt=""
+        id="lbImg"
+        draggable="false"
+      />
+      <button
+        class="lb-nav lb-next absolute top-1/2 -translate-y-1/2 right-4 w-[30px] h-[30px] flex items-center justify-center bg-white/[0.12] text-white border-0 rounded-full text-[0.5rem] cursor-pointer z-[2] [transition:background_.25s] hover:bg-white/[0.28] max-[640px]:right-2 max-[640px]:w-[38px] max-[640px]:h-[38px] max-[640px]:text-[1.1rem]"
+        id="lbNext"
+        type="button"
+        aria-label="Foto berikutnya"
+      >
+        <i class="bi bi-chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- ===== SECTION WISHES ===== -->
+    <section
+      class="wishes relative pt-[60px] px-5 pb-[90px] text-center max-[640px]:pt-[50px] max-[640px]:px-4 max-[640px]:pb-[70px]"
+    >
+      <h2
+        class="wishes-title reveal flex items-center justify-center gap-3.5 max-w-[720px] mx-auto mb-[30px] font-antic font-normal text-[clamp(2rem,7vw,3.2rem)] uppercase"
+      >
+        <span class="wishes-line flex-1 h-px bg-white"></span>
+        <span class="wishes-text whitespace-nowrap">Wishes</span>
+        <span class="wishes-line flex-1 h-px bg-white"></span>
+      </h2>
+
+      <p
+        class="wishes-intro reveal max-w-[600px] mx-auto mb-7 text-[1.1rem] leading-[1.9] max-[640px]:text-[1rem]"
+      >
+        Tuliskan harapan dan doa terbaik Bapak/Ibu/Saudara/i
+        <strong class="font-bold" id="wish-guest">Tamu Undangan</strong>
+        untuk kedua mempelai melalui kolom berikut:
+      </p>
+
+      <form
+        class="wish-form reveal max-w-[540px] mx-auto mb-10 grid gap-3.5"
+        id="wishForm"
+        autocomplete="off"
+      >
+        <input
+          class="w-full px-4 py-3 bg-[#fcfcfc] text-[#111] border-0 rounded-lg [font-family:inherit] text-[1.05rem] outline-none placeholder:text-[#757575] focus:shadow-[0_0_0_2px_rgba(255,255,255,0.5)]"
+          type="text"
+          id="wishName"
+          placeholder="Nama"
+          maxlength="40"
+          required
+        />
+        <textarea
+          class="w-full px-4 py-3 bg-[#fcfcfc] text-[#111] border-0 rounded-lg [font-family:inherit] text-[1.05rem] outline-none resize-y min-h-[90px] placeholder:text-[#757575] focus:shadow-[0_0_0_2px_rgba(255,255,255,0.5)]"
+          id="wishMsg"
+          placeholder="Ucapkan sesuatu...."
+          maxlength="300"
+          rows="3"
+          required
+        ></textarea>
+        <button
+          type="submit"
+          class="btn-send justify-self-center px-11 py-[11px] bg-white text-black border-0 rounded-lg font-antic text-[1.05rem] tracking-[0.2em] uppercase cursor-pointer [transition:background_.3s,transform_.2s] hover:bg-[#e6e6e6] active:scale-[0.96] disabled:opacity-60 disabled:cursor-wait"
+          id="wishBtn"
+        >
+          Kirim
+        </button>
+      </form>
+
+      <div
+        class="wish-list max-w-[540px] mx-auto max-h-[460px] overflow-y-auto text-left grid gap-3.5 pr-1.5 [scrollbar-width:thin] [scrollbar-color:#000_transparent] max-[640px]:max-h-[420px]"
+        id="wishList"
+        aria-live="polite"
+      ></div>
+    </section>
+
+    <!-- ===== SECTION TERIMA KASIH ===== -->
+    <footer
+      class="thanks relative pt-[70px] px-5 pb-[60px] text-center overflow-hidden max-[640px]:pt-[60px] max-[640px]:px-4 max-[640px]:pb-10"
+    >
+      <div
+        class="thanks-bg absolute inset-0 z-[-1] grayscale bg-[linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.6))]"
+      ></div>
+
+      <h2
+        class="thanks-title reveal flex items-center justify-center gap-3.5 max-w-[720px] mx-auto mb-9 font-antic font-normal text-[clamp(1.8rem,7vw,3.4rem)] uppercase [text-shadow:0_2px_10px_rgba(0,0,0,0.5)] max-[640px]:gap-2.5"
+      >
+        <span class="thanks-line flex-1 h-px bg-white"></span>
+        <span class="thanks-text whitespace-nowrap"
+          >Terima <span class="dot"></span> Kasih</span
+        >
+        <span class="thanks-line flex-1 h-px bg-white"></span>
+      </h2>
+
+      <p
+        class="thanks-text-body reveal max-w-[640px] mx-auto mb-[50px] text-[1.2rem] leading-[1.8] [text-shadow:0_1px_6px_rgba(0,0,0,0.7)] max-[640px]:text-[1.05rem] max-[640px]:mb-10"
+      >
+        Merupakan suatu kebahagiaan dan kehormatan bagi kami, apabila Bapak/
+        Ibu/ Saudara/i, berkenan hadir untuk memberikan doa restu. Atas
+        kehadiran dan doa restunya kami ucapkan terimakasih
+      </p>
+
+      <p
+        class="thanks-names reveal font-antic text-[clamp(1rem,6vw,2.6rem)] tracking-[0.06em] mb-10 [text-shadow:0_2px_8px_rgba(0,0,0,0.6)]"
+      >
+        Krisnu &amp; Asri
+      </p>
+
+      <div class="thanks-salam reveal -mt-5 mb-10 mx-auto">
+        <h3
+          class="font-antic font-normal text-[clamp(1.2rem,4.5vw,1.8rem)] tracking-[0.08em] uppercase [text-shadow:0_2px_8px_rgba(0,0,0,0.7)]"
+        >
+          Om Shanti Shanti Shanti Om
+        </h3>
+        <h3
+          class="aksara-salam font-antic font-normal mt-2.5 text-[clamp(1.5rem,5.5vw,2.2rem)] leading-[1.5] tracking-[0.08em] normal-case [text-shadow:0_2px_8px_rgba(0,0,0,0.7)]"
+        >
+          ᬒᬁ ᬰᬦ᭄ᬢᬶ ᬰᬦ᭄ᬢᬶ ᬰᬦ᭄ᬢᬶ ᬒᬁ
+        </h3>
+      </div>
+
+      <div
+        class="thanks-credit reveal flex flex-col items-center justify-center gap-1.5"
+      >
+        <a
+          class="credit-link inline-flex items-center gap-2.5 py-2 px-0 mt-8 rounded-full text-white no-underline text-[0.7rem] tracking-[0.04em] [text-shadow:0_1px_6px_rgba(0,0,0,0.6)] [transition:opacity_.3s,transform_.3s]"
+          href="https://www.instagram.com/undangan.digital.0828/"
+          target="_blank"
+          rel="noopener"
+        >
+          <i class="bi bi-instagram text-[0.7rem] leading-none"></i>
+          <span>undangan.digital.0828</span>
+        </a>
+      </div>
+    </footer>
+
+    <audio id="bgm" loop preload="auto">
+      <source src="./audio/audio-nothing.mp3" type="audio/mpeg" />
+    </audio>
+
+    <button
+      class="music-btn fixed right-[18px] bottom-[18px] z-[1000] w-[46px] h-[46px] hidden items-center justify-center bg-black/55 backdrop-blur-[6px] text-white border border-white/50 rounded-full text-[1.3rem] cursor-pointer [transition:background_.3s,transform_.2s] hover:bg-black/80 active:scale-[0.92] max-[480px]:right-3 max-[480px]:bottom-3 max-[480px]:w-[38px] max-[480px]:h-[38px] max-[480px]:text-[1rem]"
+      id="musicBtn"
+      type="button"
+      aria-label="Putar atau jeda musik"
+    >
+      <i class="bi bi-music-note-beamed"></i>
+    </button>
+
+    <script>
+      // ===== Splash logo =====
+      (() => {
+        const splash = document.getElementById("splash");
+        if (!splash) return;
+
+        setTimeout(() => splash.classList.add("done"), 3300);
+        setTimeout(() => {
+          splash.remove();
+          document.body.classList.remove("is-splash");
+        }, 4500);
+      })();
+
+      // Nama tamu dari link, contoh: index.html?to=maha
+      const nama = new URLSearchParams(location.search).get("to");
+      const guestEl = document.getElementById("guest");
+      if (guestEl) guestEl.textContent = nama || "";
+
+      // ===== Kunci scroll + musik saat Open Invitation diklik =====
+      document.body.classList.add("lock-scroll");
+
+      const bgm = document.getElementById("bgm");
+      document.querySelectorAll(".video-bg").forEach((v) => {
+        v.muted = true;
+        const coba = () => v.play().catch(() => {});
+        coba();
+        document.addEventListener("touchstart", coba, { once: true });
+        document.addEventListener("click", coba, { once: true });
+      });
+      const musicBtn = document.getElementById("musicBtn");
+      const openBtn = document.querySelector('.btn[href="#undangan"]');
+
+      const setPlaying = (on) => {
+        if (musicBtn) musicBtn.classList.toggle("playing", on);
+      };
+
+      if (openBtn) {
+        const coverContent = document.querySelector(".cover_content");
+
+        openBtn.addEventListener("click", () => {
+          document.body.classList.remove("lock-scroll");
+          if (coverContent) coverContent.classList.add("opened");
+
+          if (bgm) {
+            bgm.volume = 0.7;
+            // play() dipanggil langsung saat klik agar sesuai kebijakan autoplay browser.
+            bgm
+              .play()
+              .then(() => setPlaying(true))
+              .catch((err) => {
+                console.error("Musik gagal diputar:", err.name, err.message);
+                setPlaying(false);
+              });
+          }
+          if (musicBtn) musicBtn.classList.add("show");
+        });
+      }
+
+      // Tombol play / jeda
+      if (musicBtn && bgm) {
+        musicBtn.addEventListener("click", () => {
+          if (bgm.paused) {
+            bgm
+              .play()
+              .then(() => setPlaying(true))
+              .catch(() => {});
+          } else {
+            bgm.pause();
+            setPlaying(false);
+          }
+        });
+
+        // Jeda saat tab disembunyikan, lanjut saat kembali
+        let wasPlaying = false;
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) {
+            wasPlaying = !bgm.paused;
+            bgm.pause();
+          } else if (wasPlaying) {
+            bgm.play().catch(() => {});
+          }
+        });
+
+        bgm.addEventListener("play", () => setPlaying(true));
+        bgm.addEventListener("pause", () => setPlaying(false));
+      }
+
+      // Animasi muncul saat di-scroll (satu observer saja)
+      const io = new IntersectionObserver(
+        (items) =>
+          items.forEach((i) =>
+            i.target.classList.toggle("show", i.isIntersecting),
+          ),
+        { threshold: 0.2 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // Hitung mundur (WITA = +08:00)
+      const target = new Date("2026-12-11T14:00:00+08:00").getTime();
+      const cd = {
+        d: document.getElementById("cd-d"),
+        h: document.getElementById("cd-h"),
+        m: document.getElementById("cd-m"),
+        s: document.getElementById("cd-s"),
+      };
+
+      function tick() {
+        const s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+        if (cd.d) cd.d.textContent = Math.floor(s / 86400);
+        if (cd.h) cd.h.textContent = Math.floor((s % 86400) / 3600);
+        if (cd.m) cd.m.textContent = Math.floor((s % 3600) / 60);
+        if (cd.s) cd.s.textContent = s % 60;
+      }
+
+      if (cd.d && cd.h && cd.m && cd.s) {
+        tick();
+        setInterval(tick, 1000);
+      }
+
+      // ===== Gallery =====
+
+      // 1) Susun foto per baris
+      (() => {
+        const grid = document.getElementById("galleryGrid");
+        if (!grid) return;
+
+        const items = [...grid.querySelectorAll(".g-item")];
+        const imgs = items.map((it) => it.querySelector("img"));
+
+        const loaded = (img) =>
+          img.complete && img.naturalWidth
+            ? Promise.resolve()
+            : new Promise((res) => {
+                img.addEventListener("load", res, { once: true });
+                img.addEventListener("error", res, { once: true });
+              });
+
+        const ratioOf = (img) =>
+          img.naturalWidth && img.naturalHeight
+            ? img.naturalWidth / img.naturalHeight
+            : 0.75;
+
+        const build = () => {
+          const mobile = window.innerWidth <= 640;
+          const gap = mobile ? 8 : 12;
+          const maxPerRow = mobile ? 2 : 4;
+          const target = mobile ? 200 : 260;
+          const W = Math.floor(grid.getBoundingClientRect().width);
+          if (W < 100) return;
+
+          const data = items.map((it, i) => ({ it, r: ratioOf(imgs[i]) }));
+
+          const rows = [];
+          let cur = [];
+          let sum = 0;
+          data.forEach((d) => {
+            cur.push(d);
+            sum += d.r;
+            const width = sum * target + gap * (cur.length - 1);
+            if (width >= W || cur.length >= maxPerRow) {
+              rows.push(cur);
+              cur = [];
+              sum = 0;
+            }
+          });
+          if (cur.length) rows.push(cur);
+
+          const rowH = (row) =>
+            (W - gap * (row.length - 1)) / row.reduce((s, x) => s + x.r, 0);
+
+          if (rows.length > 1 && rowH(rows[rows.length - 1]) > target * 1.4) {
+            const last = rows.pop();
+            rows[rows.length - 1].push(...last);
+          }
+
+          grid.replaceChildren();
+          rows.forEach((row) => {
+            const h = rowH(row);
+            const div = document.createElement("div");
+            div.className = "g-row";
+            row.forEach(({ it, r }) => {
+              it.style.width = `${Math.floor(h * r)}px`;
+              it.style.height = `${Math.round(h)}px`;
+              div.appendChild(it);
+            });
+            grid.appendChild(div);
+          });
+        };
+
+        Promise.all(imgs.map(loaded)).then(() => requestAnimationFrame(build));
+
+        let lastW = window.innerWidth;
+        let timer;
+        window.addEventListener("resize", () => {
+          clearTimeout(timer);
+          timer = setTimeout(() => {
+            if (window.innerWidth !== lastW) {
+              lastW = window.innerWidth;
+              build();
+            }
+          }, 150);
+        });
+      })();
+
+      // 2) Lightbox: geser kiri-kanan + story Instagram
+      (() => {
+        const lb = document.getElementById("lightbox");
+        const lbImg = document.getElementById("lbImg");
+        const lbCount = document.getElementById("lbCount");
+        const lbStory = document.getElementById("lbStory");
+        if (!lb || !lbImg) return;
+
+        // Story hitam putih seperti galeri? ubah ke false untuk warna asli
+        const STORY_BW = false;
+
+        let imgs = [];
+        let idx = 0;
+        let busy = false;
+
+        const show = (i) => {
+          idx = (i + imgs.length) % imgs.length;
+          const im = imgs[idx];
+          lbImg.src = im.currentSrc || im.src;
+          lbImg.alt = im.alt;
+          if (lbCount) lbCount.textContent = `${idx + 1} / ${imgs.length}`;
+        };
+
+        const openLb = (img) => {
+          imgs = [...document.querySelectorAll(".g-item img")]; // urutan sesuai tampilan
+          show(imgs.indexOf(img));
+          lb.classList.add("open");
+          lb.setAttribute("aria-hidden", "false");
+        };
+        const closeLb = () => {
+          lb.classList.remove("open");
+          lb.setAttribute("aria-hidden", "true");
+        };
+
+        // Pindah foto dengan animasi geser (dir: 1 = berikutnya, -1 = sebelumnya)
+        const go = (dir) => {
+          if (busy || imgs.length < 2) return;
+          busy = true;
+          lbImg.style.transition = "transform .22s ease, opacity .22s ease";
+          lbImg.style.transform = `translateX(${-dir * 90}px)`;
+          lbImg.style.opacity = "0";
+          setTimeout(() => {
+            show(idx + dir);
+            lbImg.style.transition = "none";
+            lbImg.style.transform = `translateX(${dir * 90}px)`;
+            void lbImg.offsetWidth; // paksa render
+            lbImg.style.transition = "transform .25s ease, opacity .25s ease";
+            lbImg.style.transform = "";
+            lbImg.style.opacity = "1";
+            setTimeout(() => (busy = false), 250);
+          }, 220);
+        };
+
+        // Buka dari galeri
+        document.addEventListener("click", (e) => {
+          const item = e.target.closest(".g-item");
+          if (item) openLb(item.querySelector("img"));
+        });
+
+        // Tombol
+        document.getElementById("lbClose")?.addEventListener("click", closeLb);
+        document
+          .getElementById("lbPrev")
+          ?.addEventListener("click", () => go(-1));
+        document
+          .getElementById("lbNext")
+          ?.addEventListener("click", () => go(1));
+
+        // Keyboard
+        document.addEventListener("keydown", (e) => {
+          if (!lb.classList.contains("open")) return;
+          if (e.key === "Escape") closeLb();
+          if (e.key === "ArrowLeft") go(-1);
+          if (e.key === "ArrowRight") go(1);
+        });
+
+        // Geser (jari atau mouse)
+        let startX = 0,
+          dx = 0,
+          dragging = false,
+          moved = false;
+
+        lb.addEventListener("pointerdown", (e) => {
+          if (e.target.closest("button")) return;
+          dragging = true;
+          moved = false;
+          startX = e.clientX;
+          dx = 0;
+          lbImg.style.transition = "none";
+        });
+        lb.addEventListener("pointermove", (e) => {
+          if (!dragging) return;
+          dx = e.clientX - startX;
+          if (Math.abs(dx) > 8) moved = true;
+          lbImg.style.transform = `translateX(${dx}px)`;
+          lbImg.style.opacity = String(1 - Math.min(Math.abs(dx) / 500, 0.5));
+        });
+        const endDrag = () => {
+          if (!dragging) return;
+          dragging = false;
+          if (Math.abs(dx) > 60) {
+            go(dx < 0 ? 1 : -1);
+          } else {
+            lbImg.style.transition = "transform .2s ease, opacity .2s ease";
+            lbImg.style.transform = "";
+            lbImg.style.opacity = "1";
+          }
+        };
+        lb.addEventListener("pointerup", endDrag);
+        lb.addEventListener("pointercancel", endDrag);
+
+        // Klik area gelap menutup (bukan setelah menggeser)
+        lb.addEventListener("click", (e) => {
+          if (moved) {
+            moved = false;
+            return;
+          }
+          if (e.target === lb) closeLb();
+        });
+
+        /* ---------- STORY INSTAGRAM (1080 x 1920) ---------- */
+        const toGray = (ctx, w, h) => {
+          const d = ctx.getImageData(0, 0, w, h);
+          const p = d.data;
+          for (let i = 0; i < p.length; i += 4) {
+            const g = p[i] * 0.3 + p[i + 1] * 0.59 + p[i + 2] * 0.11;
+            p[i] = p[i + 1] = p[i + 2] = g;
+          }
+          ctx.putImageData(d, 0, 0);
+        };
+
+        const roundRect = (ctx, x, y, w, h, r) => {
+          ctx.beginPath();
+          ctx.moveTo(x + r, y);
+          ctx.arcTo(x + w, y, x + w, y + h, r);
+          ctx.arcTo(x + w, y + h, x, y + h, r);
+          ctx.arcTo(x, y + h, x, y, r);
+          ctx.arcTo(x, y, x + w, y, r);
+          ctx.closePath();
+        };
+
+        const makeStory = async (src) => {
+          const img = new Image();
+          img.src = src;
+          await img.decode();
+          try {
+            await document.fonts.load('64px "Abhaya Libre"');
+            await document.fonts.load('64px "Antic Didone"');
+          } catch {}
+
+          const W = 1080,
+            H = 1920;
+          const c = document.createElement("canvas");
+          c.width = W;
+          c.height = H;
+          const ctx = c.getContext("2d");
+
+          // Latar: foto yang sama, diperkecil lalu dibesarkan (efek blur), digelapkan
+          const small = document.createElement("canvas");
+          small.width = 27;
+          small.height = 48;
+          const sctx = small.getContext("2d");
+          const cs = Math.max(27 / img.naturalWidth, 48 / img.naturalHeight);
+          sctx.drawImage(
+            img,
+            (27 - img.naturalWidth * cs) / 2,
+            (48 - img.naturalHeight * cs) / 2,
+            img.naturalWidth * cs,
+            img.naturalHeight * cs,
+          );
+          if (STORY_BW) toGray(sctx, 27, 48);
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = "high";
+          ctx.drawImage(small, 0, 0, W, H);
+          ctx.fillStyle = "rgba(0,0,0,0.62)";
+          ctx.fillRect(0, 0, W, H);
+
+          // Foto utama (utuh, tidak dipotong)
+          const maxW = 900,
+            maxH = 1180;
+          const s = Math.min(maxW / img.naturalWidth, maxH / img.naturalHeight);
+          const pw = Math.round(img.naturalWidth * s);
+          const ph = Math.round(img.naturalHeight * s);
+          const px = Math.round((W - pw) / 2);
+          const py = Math.round(1000 - ph / 2);
+
+          const pc = document.createElement("canvas");
+          pc.width = pw;
+          pc.height = ph;
+          const pctx = pc.getContext("2d");
+          pctx.drawImage(img, 0, 0, pw, ph);
+          if (STORY_BW) toGray(pctx, pw, ph);
+
+          ctx.save();
+          ctx.shadowColor = "rgba(0,0,0,0.6)";
+          ctx.shadowBlur = 60;
+          ctx.shadowOffsetY = 20;
+          roundRect(ctx, px, py, pw, ph, 36);
+          ctx.fillStyle = "#000";
+          ctx.fill();
+          ctx.restore();
+
+          ctx.save();
+          roundRect(ctx, px, py, pw, ph, 36);
+          ctx.clip();
+          ctx.drawImage(pc, px, py);
+          ctx.restore();
+
+          // Teks
+          ctx.fillStyle = "#fff";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.shadowColor = "rgba(0,0,0,0.5)";
+          ctx.shadowBlur = 16;
+
+          ctx.font = '40px "Abhaya Libre", serif';
+          ctx.fillText("THE WEDDING OF", W / 2, 250);
+
+          ctx.font = '104px "Abhaya Libre", serif';
+          ctx.fillText("KRISNU & ASRI", W / 2, 350);
+
+          ctx.font = '44px "Abhaya Libre", serif';
+          ctx.fillText("JUMAT, 11 DESEMBER 2026", W / 2, 1670);
+
+          ctx.fillStyle = "rgba(255,255,255,0.75)";
+          ctx.font = '34px "Abhaya Libre", serif';
+          ctx.fillText("Ketewel, Sukawati, Gianyar, Bali", W / 2, 1738);
+
+          return new Promise((res, rej) =>
+            c.toBlob(
+              (b) => (b ? res(b) : rej(new Error("toBlob gagal"))),
+              "image/png",
+            ),
+          );
+        };
+
+        if (lbStory) {
+          const label = lbStory.querySelector("span");
+          lbStory.addEventListener("click", async () => {
+            const old = label.textContent;
+            lbStory.disabled = true;
+            label.textContent = "Menyiapkan...";
+            try {
+              const blob = await makeStory(lbImg.src);
+              const file = new File(
+                [blob],
+                `story-krisnu-asri-${idx + 1}.png`,
+                {
+                  type: "image/png",
+                },
+              );
+
+              if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                await navigator.share({ files: [file] }); // pilih Instagram > Stories
+              } else {
+                const a = document.createElement("a");
+                a.href = URL.createObjectURL(blob);
+                a.download = file.name;
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+                label.textContent = "Tersimpan";
+                setTimeout(() => (label.textContent = old), 1800);
+              }
+            } catch (err) {
+              if (err.name !== "AbortError") {
+                console.error("Story gagal:", err);
+                alert(
+                  "Gagal membuat story. Coba buka lewat Live Server atau HTTPS.",
+                );
+              }
+            } finally {
+              lbStory.disabled = false;
+              if (label.textContent === "Menyiapkan...")
+                label.textContent = old;
+            }
+          });
+        }
+      })();
+
+      // 3) Video galeri: suara video menggantikan musik latar
+      const gv = document.getElementById("galleryVideo");
+      if (gv) {
+        gv.muted = true; // syarat autoplay, tamu menyalakan suara lewat kontrol
+
+        let musicWasOn = false; // apakah musik menyala sebelum video bersuara
+
+        const videoHasSound = () => !gv.muted && gv.volume > 0 && !gv.paused;
+
+        // Musik berhenti sementara
+        const duckMusic = () => {
+          if (bgm && !bgm.paused) {
+            musicWasOn = true;
+            bgm.pause();
+          }
+        };
+
+        // Musik lanjut kalau sebelumnya menyala dan video tidak lagi bersuara
+        const restoreMusic = () => {
+          if (bgm && musicWasOn && !videoHasSound()) {
+            musicWasOn = false;
+            bgm.play().catch(() => {});
+          }
+        };
+
+        gv.addEventListener("volumechange", () => {
+          if (!gv.muted) {
+            if (gv.volume === 0) gv.volume = 1; // pastikan benar-benar terdengar
+            if (gv.paused) gv.play().catch(() => {});
+            duckMusic();
+          } else {
+            restoreMusic();
+          }
+        });
+
+        gv.addEventListener("play", () => {
+          if (!gv.muted) duckMusic();
+        });
+        gv.addEventListener("pause", restoreMusic);
+
+        // Putar saat terlihat, jeda saat keluar layar
+        new IntersectionObserver(
+          (items) =>
+            items.forEach((i) => {
+              if (i.isIntersecting) gv.play().catch(() => {});
+              else gv.pause(); // memicu restoreMusic lewat event "pause"
+            }),
+          { threshold: 0.4 },
+        ).observe(gv);
+      }
+
+      // ===== Wishes =====
+      (() => {
+        const form = document.getElementById("wishForm");
+        const list = document.getElementById("wishList");
+        if (!form || !list) return;
+
+        const API =
+          "https://script.google.com/macros/s/AKfycbz7LvmlJ264eh007inmSUCTzz4SSjlMEPO_WRXWxUjPo8NqUcw_HjcsMTztaglwgr10oA/exec";
+
+        const nameEl = document.getElementById("wishName");
+        const msgEl = document.getElementById("wishMsg");
+        const btn = document.getElementById("wishBtn");
+        const wishGuest = document.getElementById("wish-guest");
+
+        if (nama) {
+          nameEl.value = nama;
+          if (wishGuest) wishGuest.textContent = nama;
+        }
+
+        const fmt = (t) => {
+          const d = new Date(t);
+          return isNaN(d)
+            ? ""
+            : d.toLocaleDateString("id-ID", {
+                day: "numeric",
+                month: "long",
+                year: "numeric",
+              });
+        };
+
+        const render = (items) => {
+          list.replaceChildren();
+          if (!items.length) {
+            const p = document.createElement("p");
+            p.className = "wish-empty";
+            p.textContent = "Belum ada ucapan. Jadilah yang pertama!";
+            list.appendChild(p);
+            return;
+          }
+          items.forEach((w) => {
+            const box = document.createElement("div");
+            box.className = "wish-item";
+            const h = document.createElement("h4");
+            h.textContent = w.name;
+            const p = document.createElement("p");
+            p.textContent = w.message;
+            const s = document.createElement("small");
+            s.textContent = fmt(w.time);
+            box.append(h, p, s);
+            list.appendChild(box);
+          });
+        };
+
+        const load = async () => {
+          try {
+            const res = await fetch(API);
+            const data = await res.json();
+            render(Array.isArray(data) ? data : []);
+          } catch {
+            render([]);
+          }
+        };
+
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const data = {
+            name: nameEl.value.trim(),
+            message: msgEl.value.trim(),
+          };
+          if (!data.name || !data.message) return;
+
+          btn.disabled = true;
+          btn.textContent = "Mengirim...";
+          try {
+            // Tanpa header Content-Type, supaya tidak kena preflight CORS
+            await fetch(API, { method: "POST", body: JSON.stringify(data) });
+            msgEl.value = "";
+            await load();
+            list.scrollTo({ top: 0, behavior: "smooth" });
+            btn.textContent = "Terkirim";
+          } catch {
+            btn.textContent = "Gagal, coba lagi";
+          }
+          setTimeout(() => {
+            btn.disabled = false;
+            btn.textContent = "Kirim";
+          }, 1800);
+        });
+
+        load();
+      })();
+    </script>
+  </body>
+</html>
